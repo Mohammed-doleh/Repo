@@ -1,0 +1,9 @@
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJVc2VyVVVJRCI6Ijk2MWRiNTc2LTM3ZjktNGE0Ny04MjBjLTcwZWU3NGMzYzMwNSIsImlzcyI6ImJvb3QuZGV2IiwiZXhwIjoxNzcwNDAzMTYxLCJpYXQiOjE3NzAzOTk1NjF9.tpVd0JTaVPK_2nxqL4xkSW6nIaNlJXe0ACj-7cotQwE
+api_url: https://api.boot.dev
+color:
+    gray: "8"
+    green: "2"
+    red: "1"
+frontend_url: https://boot.dev
+last_refresh: 1770399561
+refresh_token: FvlARvsPhGEnJaivNTHmvbub0fqpePy1

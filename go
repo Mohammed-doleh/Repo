@@ -1,0 +1,1 @@
+/root/.local/opt/go-bin-v1.25.7
